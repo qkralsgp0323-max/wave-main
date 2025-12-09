@@ -1,0 +1,19 @@
+#marquee {
+    z-index: 10;
+    position: absolute;
+    top: 70%;
+    left: 0;
+    ul{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 3rem;
+        li{
+            padding: 2rem;
+            background-color: #fff;
+            border: 1.5px solid #ddd;
+            border-radius: 3rem;
+            box-shadow: 2px 2px 20px #ddd;
+        }
+    }
+}
